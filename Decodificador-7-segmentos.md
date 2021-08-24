@@ -6,11 +6,11 @@
 ## Desarrollo
 **Para realizar esta práctica se tomarán como entradas un bus conformado por el puerto B y como salida el puerto D, de esta manera se tomarán los bits más significativos y los menos significativos como números independientes los cuales se sumarán y porsteriormente se mostrará su resultado correspondiente en Hexadecimal gracias a la utilización de un decoder.**
 
-**Por lo tanto, el código cuenta con 4 partes importantes:
+Por lo tanto, el código cuenta con 4 partes importantes:
 -Configuración de bits
 -Declaraciones
 -Loop principal
--Decoder**
+-Decoder
 
 ## Videos
 
