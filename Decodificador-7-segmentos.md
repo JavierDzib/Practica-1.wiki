@@ -21,6 +21,7 @@ Al final resultado de la suma de los dos numeros manipulados por el registro B s
 ## Videos
 
 De esta manera, el proyecto se realizará con Mplabx y se simulará con ayuda de Proteus.
+
 Link para ver simulación: [Video simulación con Pic18 simulator](https://youtu.be/V8bdC2D3HnU)
 
 ## Preguntas y Resultados
