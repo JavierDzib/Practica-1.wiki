@@ -24,6 +24,8 @@ De esta manera, el proyecto se realizará con Mplabx y se simulará con ayuda de
 
 Link para ver simulación: [Video simulación con Pic18 simulator](https://youtu.be/V8bdC2D3HnU)
 
+Link para ver simulación: [Video simulación de circuito con Proteus](https://youtu.be/5VSFCxvpe50)
+
 ## Preguntas y Resultados
 
 1) Debido a la situación de los pines tomé la desición de usar el registro completo para cada numero ya que no se contaba con metodos para tomar los valores de manera asincrona desde los mismos 4 bits por lo que se tuvieron dos numeros formados por 4 bits, entonces se tenian dos numeros de 4 bits en un mismo registro.
